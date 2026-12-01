@@ -34,8 +34,6 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#ponuka">Preskočiť na formulár</a>
-
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="wordmark" href="./" aria-label="Ján Kabát – záhradník, domov">
@@ -65,7 +63,7 @@
           <a class="btn btn--primary" href="tel:+421904722643">
             <span class="hide-sm">Zavolať&ensp;+421 904 722 643</span><span class="show-sm">Zavolať</span>
           </a>
-          <a class="btn btn--ghost" href="#realizacie">
+          <a class="btn btn--ghost" href="img/ziva-plot-1018.webp" id="open-gallery">
             <span class="hide-sm">Pozrieť realizácie</span><span class="show-sm">Realizácie</span>
           </a>
         </div>
@@ -76,125 +74,32 @@
         <li>Odvoz a&nbsp;likvidácia odpadu</li>
       </ul>
     </section>
-
-    <section class="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="label label--dark">Služby</p>
-          <h2 id="services-title" class="section-title">Čo pre vás urobím</h2>
-        </header>
-        <ol class="services__list">
-          <li class="service">
-            <span class="service__num" aria-hidden="true">I</span>
-            <h3 class="service__title">Strihanie živých plotov</h3>
-            <p>Živé ploty, okrasné stromy aj bonsaje zastrihnem rovno alebo do tvaru, aký chcete.</p>
-          </li>
-          <li class="service">
-            <span class="service__num" aria-hidden="true">II</span>
-            <h3 class="service__title">Trávnik a&nbsp;údržba</h3>
-            <p>Kosenie, vertikutácia, hnojenie a&nbsp;postreky. Pletie a&nbsp;čistenie záhonov od buriny.</p>
-          </li>
-          <li class="service">
-            <span class="service__num" aria-hidden="true">III</span>
-            <h3 class="service__title">Výsadba a&nbsp;úpravy</h3>
-            <p>Sadím rastliny a&nbsp;stromy, upravím záhony, štrkujem a&nbsp;vyčistím zarastený pozemok.</p>
-          </li>
-        </ol>
-        <p class="services__note">V&nbsp;zime robím výruby rizikových stromov, orezy a&nbsp;znižovanie korún.</p>
-      </div>
-    </section>
-
-    <section class="work" id="realizacie" aria-labelledby="work-title">
-      <div class="wrap work__grid">
-        <figure class="work__figure">
-          <img src="img/ziva-plot-1018.webp"
-               srcset="img/ziva-plot-640.webp 640w, img/ziva-plot-1018.webp 1018w"
-               sizes="(min-width: 1024px) 560px, 100vw"
-               width="1018" height="1366" loading="lazy" decoding="async"
-               alt="Rovno zastrihnutý vysoký živý plot vedľa trávnika a terasy, v pozadí pole a kopce">
-          <figcaption>Strihanie živého plotu</figcaption>
-        </figure>
-        <div class="work__text">
-          <p class="label">Realizácie</p>
-          <h2 id="work-title" class="section-title">Rovná hrana, čistý trávnik, odvezený odpad</h2>
-          <p>
-            Živý plot strihám po celej dĺžke do jednej línie, aby z&nbsp;terasy aj z&nbsp;ulice pôsobil ako stena.
-            Konáre a&nbsp;trávu po práci naložím, odveziem a&nbsp;zlikvidujem.
-          </p>
-          <a class="btn btn--primary" href="#ponuka">Chcem cenovú ponuku</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="ponuka" aria-labelledby="contact-title">
-      <div class="wrap contact__inner">
-        <header class="section-head">
-          <p class="label label--dark">Kontakt</p>
-          <h2 id="contact-title" class="section-title">Nezáväzná cenová ponuka</h2>
-          <p class="section-sub">Napíšte, čo treba urobiť a&nbsp;kde. Ozvem sa vám a&nbsp;dohodneme si obhliadku.
-            Radšej voláte? <a href="tel:+421904722643">+421 904 722 643</a></p>
-        </header>
-        <form class="form" id="quote-form" novalidate>
-          <div class="field">
-            <label for="f-name">Meno</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-phone">Telefón</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="09xx xxx xxx" required>
-          </div>
-          <div class="field field--full">
-            <label for="f-msg">Čo treba urobiť</label>
-            <textarea id="f-msg" name="message" rows="4" placeholder="Napr. ostrihať 20 m živého plotu, Častkovce"></textarea>
-          </div>
-          <div class="field--full form__foot">
-            <button class="btn btn--dark" type="submit">Odoslať dopyt</button>
-            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
-          </div>
-        </form>
-      </div>
-    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>Ján Kabát&ensp;·&ensp;IČO [IČO]&ensp;·&ensp;Častkovce&ensp;·&ensp;<a href="tel:+421904722643">+421 904 722 643</a></p>
+  <dialog class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery__bar">
+      <p class="label" id="gallery-title">Realizácie</p>
+      <button class="gallery__close" type="button" id="gallery-close" aria-label="Zavrieť">Zavrieť</button>
     </div>
-  </footer>
-
-  <div class="callbar" id="callbar">
-    <a class="btn btn--primary" href="tel:+421904722643">Zavolať +421 904 722 643</a>
-  </div>
+    <figure class="gallery__figure">
+      <img src="img/ziva-plot-1018.webp"
+           srcset="img/ziva-plot-640.webp 640w, img/ziva-plot-1018.webp 1018w"
+           sizes="(min-width: 768px) 560px, 100vw"
+           width="1018" height="1366" loading="lazy" decoding="async"
+           alt="Rovno zastrihnutý vysoký živý plot vedľa trávnika a terasy, v pozadí pole a kopce">
+      <figcaption>Strihanie živého plotu</figcaption>
+    </figure>
+  </dialog>
 
   <script>
-    // Sticky call bar appears once the hero buttons scroll out of view.
+    // "Pozrieť realizácie" opens a simple photo dialog (Esc or button closes it).
     (function () {
-      var bar = document.getElementById('callbar');
-      var actions = document.getElementById('hero-actions');
-      if (!('IntersectionObserver' in window)) { bar.classList.add('is-visible'); return; }
-      new IntersectionObserver(function (entries) {
-        bar.classList.toggle('is-visible', !entries[0].isIntersecting);
-      }).observe(actions);
-    })();
-
-    // Demo form: validates, but does not send anything yet.
-    (function () {
-      var form = document.getElementById('quote-form');
-      var status = document.getElementById('form-status');
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var missing = Array.prototype.filter.call(form.querySelectorAll('[required]'), function (el) {
-          var bad = !el.value.trim();
-          el.setAttribute('aria-invalid', bad ? 'true' : 'false');
-          return bad;
-        });
-        if (missing.length) {
-          status.textContent = 'Vyplňte prosím meno a telefón.';
-          missing[0].focus();
-          return;
-        }
-        status.textContent = 'Ukážka: formulár zatiaľ nič neodosiela. Zavolajte prosím na +421 904 722 643.';
-      });
+      var dlg = document.getElementById('gallery');
+      var open = document.getElementById('open-gallery');
+      if (typeof dlg.showModal !== 'function') return; // falls back to the plain link
+      open.addEventListener('click', function (e) { e.preventDefault(); dlg.showModal(); });
+      document.getElementById('gallery-close').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
     })();
   </script>
 </body>
